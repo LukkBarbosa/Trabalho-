@@ -1,0 +1,194 @@
+//Class Cassino
+public class Cassino {
+     String nome;
+     String local;
+
+    public Cassino(String nome, String local) {
+        this.nome = nome;
+        this.local = local;
+    
+    }
+  
+    public void abrir() {
+        System.out.println("Cassino") + nome + "aberto!");
+    }
+
+    public void fechar() {
+        System.out.println("Cassino") + nome + "fechado!");
+
+    }
+
+    //Getters e Setters
+    public String getNome() {
+        return nome;
+    }
+    
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public String getLocal() {
+        return local;
+    }
+
+    public void setLocal(String local) {
+        this.nome = local
+    }
+        
+ }
+
+ //Class Mesa
+public class Mesa{
+    private int numero;
+    private double limite;
+
+    public Mesa(int numero, double limite) {
+        this.numero = numero;
+        this.limite = limite;
+    }
+
+    public void iniciarJogo() {
+        System.out.println("Mesa" + numero + "iniciou um jogo");
+    }
+
+    public void fecharMesa() {
+        System.out.println("Mesa" + numero + "foi fechada!");
+    }
+
+    //Getters e Setters
+    public int getNumero() {
+        return numero;
+    }
+
+    public void setNumero(int numero) {
+        this.numero = numero;
+    }
+
+    public double getLimite() {
+        return limite;
+    }
+
+    public void setLimite(double limite) {
+        this.limite = limite;
+    }
+}
+
+//Class Jogo
+public class Jogo {
+    private String nome;
+    private String tipo;
+
+    public Jogo(String nome, String tipo) {
+       this.nome = nome;
+       this.tipo = tipo;
+    }
+
+    public void iniciar() {
+        System.out.println("Jogo" + nome + "iniciado!")
+    }
+    
+    public void finalizar() {
+        System.out.println("Jogo" + nome + "finalizado!")
+    }
+
+    //Getters e Setters
+    public String getNome() {
+        return nome;
+    }
+  
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+   
+    public void setTipo() {
+         return tipo;
+    }
+
+    public void getTipo() {
+        this.tipo = tipo;
+    }
+
+}
+
+//Class Jogador 
+public class Jogador {
+    private String nome;
+    private double saldo;
+
+    public Jogador(String nome, double saldo) {
+        this.nome = nome;
+        this.saldo = saldo;
+    }
+
+    public void apostar(double valor) {
+        if(valor <= saldo) {
+            saldo -= valor;
+            System.out.println(nome + " apostou R$ " + valor);
+        } else {
+            System.out.println("Saldo insuficiente para apostar!");
+       
+        }
+
+}
+
+    public void sacarPremio(double valor) {
+        saldo += valor;
+        System.out.println(nome + "sacou premio de R$" + valor);
+    }
+
+}
+
+//Getters e Setters
+
+public Strong getNome() {
+    return nome;
+}
+
+public void setNome(String nome) {
+    this.nome = nome;
+}
+
+public double getSaldo() {
+    return saldo;
+}
+
+public void setSaldo(double saldo) {
+    this.saldo = valor;
+   }
+
+//Class Aposta
+public class Aposta {
+    private double valor;
+    private String resultado;
+
+    public Aposta(double valor, String resultado) {
+        this.valor = valor;
+        this.resultado = resultado;
+    }
+
+    public double calculaPremio() {
+        if ("ganhou".equalsIgnoreCase(resultado)) {
+            return valor * 2; //Exemplo; premio é o dobro da apsota
+        }
+        return 0;
+    
+    }
+
+}
+
+//Getters e Setters
+public double getValor() {
+    return valor;
+}
+
+public void setValor(double valor) {
+    this.valor = valor;
+}
+
+public String getResultado() {
+    return resultado;
+} 
+
+public void setResultado(String resultado) {
+    this.resultado = resultado;
+}
